@@ -1,0 +1,34 @@
+services:
+  - type: worker
+    name: mineblaze-tab-bot
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: mineblaze-tab-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: ADMIN_USER_ID
+        sync: false
+      - key: MC_HOST
+        value: mc.mineblaze.net
+      - key: MC_PORT
+        value: "25565"
+      - key: MC_USERNAME
+        sync: false
+      - key: MC_PASSWORD
+        sync: false
+      - key: MC_VERSION
+        value: auto
+      - key: MC_MODE_COMMAND
+        value: /kp2
+      - key: MC_MODE_WAIT_MS
+        value: "7000"
+      - key: MC_CONNECT_TIMEOUT_MS
+        value: "45000"
+      - key: DATA_DIR
+        value: /var/data

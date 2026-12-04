@@ -1,0 +1,19 @@
+{
+  "name": "mineblaze-tab-discord",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord PNG TAB viewer for a Minecraft server using Mineflayer",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "mineflayer": "^4.31.0"
+  }
+}
